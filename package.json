@@ -12,7 +12,7 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "lucide-react": "^1.96.0",
+    "lucide-react": "^1.98.0",
     "next": "^16.5.3",
     "node-cache": "^5.1.2",
     "pg": "^8.23.1",
